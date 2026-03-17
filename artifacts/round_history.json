@@ -1,0 +1,71 @@
+[
+  {
+    "round": 1,
+    "clients": [
+      {
+        "client_id": "client_1",
+        "num_samples": 8,
+        "metrics": {
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "samples": 4
+        }
+      },
+      {
+        "client_id": "client_2",
+        "num_samples": 8,
+        "metrics": {
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "samples": 4
+        }
+      }
+    ]
+  },
+  {
+    "round": 2,
+    "clients": [
+      {
+        "client_id": "client_1",
+        "num_samples": 8,
+        "metrics": {
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "samples": 4
+        }
+      },
+      {
+        "client_id": "client_2",
+        "num_samples": 8,
+        "metrics": {
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "samples": 4
+        }
+      }
+    ]
+  },
+  {
+    "round": 3,
+    "clients": [
+      {
+        "client_id": "client_1",
+        "num_samples": 8,
+        "metrics": {
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "samples": 4
+        }
+      },
+      {
+        "client_id": "client_2",
+        "num_samples": 8,
+        "metrics": {
+          "accuracy": 1.0,
+          "f1": 1.0,
+          "samples": 4
+        }
+      }
+    ]
+  }
+]
